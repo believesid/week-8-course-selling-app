@@ -1,0 +1,2 @@
+const JWT_ADMIN_PASSWORD = "process.env.Jwt_ADMIN_PASSWORD";
+const JWT_USER_PASSWORD = "process.env.JWT_USER-PASSWORD";
