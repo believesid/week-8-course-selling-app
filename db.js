@@ -1,7 +1,7 @@
 const mongoose = require("mongoose");
 const Schema = mongoose.Schema;
 console.log("connected to mongoose");
-mongoose.connect("mongodb://100xdevs:U2464fiJBgkX2Nmk@ac-cfq6qnv-shard-00-00.vgjqkdu.mongodb.net:27017,ac-cfq6qnv-shard-00-01.vgjqkdu.mongodb.net:27017,ac-cfq6qnv-shard-00-02.vgjqkdu.mongodb.net:27017/course-app-db?ssl=true&replicaSet=atlas-uwa625-shard-0&authSource=admin&retryWrites=true&w=majority");
+mongoose.connect("process.env.MONGO_URL");
 
 
 const ObjectId = mongoose.Types.ObjectId;
